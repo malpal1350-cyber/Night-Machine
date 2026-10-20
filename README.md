@@ -45,7 +45,19 @@ You can have your session start manually, with a timer, or at a specific time. T
 
 [Website Link for PWA Downloading: https://night-machine--malpal1350.replit.app/](https://night-machine--malpal1350.replit.app/)
 
-My setup: I have a Raspberry Pi 5 with 4GB of RAM and 128GB of storage running ubuntu os. i use a 7in made for raspberry pi 5 touch screen and if i need to i have a wireless mouse i can quickly pull out of my night stand if i need it.
+My setup: I have a Raspberry Pi 5 with 4GB of RAM and 128GB of storage running ubuntu os. i use a 7in made for raspberry pi 5 touch screen (I dont recommend getting a screen smaller then 7 in) and if i need to i have a wireless mouse i can quickly pull out of my night stand if i need it.
+
+FAQ:
+
+Q: Can I leave my os on power saver mode?
+
+A: Yes and you should to keep power consumption low if this app is what you mainly use your pi for.
+
+Q: Can I backup my data?
+
+A: Yes in app settings you can back up all your data or backup groups and stuff to share your setup to others without sharing session data.
+
+
 
 
 
