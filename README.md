@@ -51,11 +51,19 @@ FAQ:
 
 Q: Can I leave my os on power saver mode?
 
-A: Yes and you should to keep power consumption low if this app is what you mainly use your pi for.
+A: Yes and you should to keep power consumption low if this app is what you mainly use your device/pi for.
 
 Q: Can I backup my data?
 
 A: Yes in app settings you can back up all your data or backup groups and stuff to share your setup to others without sharing session data.
+
+Q: How do i get rid of the music controls on the home menu and screen saver?
+
+A: Once music has stopped playing the music controls auto hide after 5 Minutes.
+
+Q: How do i trigger a mood?
+
+A: Click the audio wave in the home menu then select a mood you created and the session will start with your selected groups (you can still stop/start any group during the session).
 
 
 
