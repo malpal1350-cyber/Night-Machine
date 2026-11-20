@@ -27,11 +27,11 @@ Features:
 - Tons of customizability
 - Sound Circle (be able to upload your own sounds for users to use, coming in a future update)
 
-Note when downloading. There is a PWA option, [which is linked](https://night-machine--malpal1350.replit.app/), so you can download directly from the browser. If you just use it on the website and don't download it, you will have reliability issues due to strict browser limits, especially for audio, so use it in the browser for testing only. If for some reason you can't download from the browser (only browsers like Chrome and Chromium support PWA downloading), you can download the zip file. The app, when downloaded onto your device, will be under a GB.
+Note when downloading. There is a PWA option, [which is linked](https://night-machine--malpal1350.replit.app/), so you can download directly from the browser. If you just use it on the website and don't download it, you will have reliability issues due to strict browser limits, especially for audio, so use it in the browser for testing only. If, for some reason, you can't download from the browser (only browsers like Chrome and Chromium support PWA downloading), you can download the ZIP file.
 
 To start, create groups, upload audio files, adjust group settings and profiles, and click Start. You can even use this as a regular audio player. And there are many other features, like an alarm. Enjoy!!
 
-Create groups: choose a name, color, icon, and whether it is a main group, effect group, etc. Main sounds play constantly; for example, a 3-minute file of crickets, and an effect group is for something like thunder. You can have multiple files on an effect group, and they will be picked at random. You can choose when this happens. 
+Create groups: choose a name, color, icon, and whether it is a main group, effect group, etc. Main sounds play constantly; for example, a 3-minute file of crickets, and an effect group is for something like thunder. You can have multiple files in an effect group, and they will be picked at random. You can choose when this happens. 
 
 Also, you can choose to limit, for example, after 5 plays or after a certain amount of time (fixed or random).
 
@@ -45,25 +45,25 @@ You can have your session start manually, with a timer, or at a specific time. T
 
 [Website Link for PWA Downloading: https://night-machine--malpal1350.replit.app/](https://night-machine--malpal1350.replit.app/)
 
-My setup: I have a Raspberry Pi 5 with 4GB of RAM and 128GB of storage running ubuntu os. i use a 7in made for raspberry pi 5 touch screen (I dont recommend getting a screen smaller then 7 in) and if i need to i have a wireless mouse i can quickly pull out of my night stand if i need it.
+My setup: I have a Raspberry Pi 5 with 4GB of RAM and 128GB of storage running ubuntu os. I use a 7-inch screen made for Raspberry Pi 5 touch screen (I don't recommend getting a screen smaller than 7 in), and if I need to, I have a wireless mouse & keyboard combo I can quickly pull out of my nightstand if I need it.
 
 FAQ:
 
 Q: Can I leave my os on power saver mode?
 
-A: Yes and you should to keep power consumption low if this app is what you mainly use your device/pi for.
+A: Yes, and you should, to keep power consumption low if this app is what you mainly use your device/pi for.
 
-Q: Can I backup my data?
+Q: Can I back up my data?
 
-A: Yes in app settings you can back up all your data or backup groups and stuff to share your setup to others without sharing session data.
+A: Yes, in app settings you can back up all your data or backup groups and stuff to share your setup with others without sharing session data.
 
-Q: How do i get rid of the music controls on the home menu and screen saver?
+Q: How do I get rid of the music controls on the home menu and screen saver?
 
-A: Once music has stopped playing the music controls auto hide after 5 Minutes.
+A: Once music has stopped playing, the music controls auto-hide after 5 Minutes.
 
-Q: How do i trigger a mood?
+Q: How do I trigger a mood?
 
-A: Click the audio wave in the home menu then select a mood you created and the session will start with your selected groups (you can still stop/start any group during the session).
+A: Click the audio wave in the home menu, then select a mood you created, and the session will start with your selected groups (you can still stop/start any group during the session).
 
 
 
