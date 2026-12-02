@@ -22,7 +22,7 @@ Features:
 - Music Player
 - Flashlight for night mode
 - Schedule Start
-- Alarm
+- Alarm, Timer, & Stopwatch
 - Offline Pro user optimized
 - Tons of customizability
 - Sound Circle (be able to upload your own sounds for users to use, coming in a future update)
