@@ -1,9 +1,9 @@
 # Night-Machine
-TEMPORARY NOTICE FOR ALL USERS!!! THE APP IS NOT A FULL DESKTOP APP. THE PWA OPTION (DOWNLOAD FROM THE WEBSITE LINK) IS CURRENTLY THE BEST WAY TO DOWNLOAD THE APP. I HOPEFULLY, IN THE NEAR FUTURE, TO HAVE A QUICK, EASY WAY TO DOWNLOAD THE FULL DESKTOP APP WITHOUT NEEDING DECENT COMPUTER KNOWLEDGE. THE PWA OPTION, SINCE IT'S TECHNICALLY A BROWSER APP, DOES NOT SUPPORT ALL THE FEATURES LIKE WIRELESS CONTROLS (HOPEFULLY GET TO ACTUALLY WORKING IN THE FUTURE) AND SCREEN SLEEP (MAINLY FOR LINUX). 
+TEMPORARY NOTICE FOR ALL USERS!!! THE APP IS NOT A FULL DESKTOP APP. THE PWA OPTION (DOWNLOAD FROM THE WEBSITE LINK) IS CURRENTLY THE BEST WAY TO DOWNLOAD THE APP. I HOPEFULLY, IN THE NEAR FUTURE, TO HAVE A QUICK, EASY WAY TO DOWNLOAD THE FULL DESKTOP APP WITHOUT NEEDING DECENT COMPUTER KNOWLEDGE. THE PWA OPTION, SINCE IT'S TECHNICALLY A BROWSER APP, DOES NOT SUPPORT ALL THE FEATURES LIKE WIRELESS CONTROLS (HOPEFULLY GET TO ACTUALLY WORKING IN THE FUTURE) AND SCREEN SLEEP. 
 
 BECAUSE I DON'T HAVE THE BEST COMPUTER KNOWLEDGE, I DON'T REALLY KNOW HOW TO MAKE THIS APP A FULL DESKTOP APP
 
-(Sorry for the all caps, but I need everyone to know this. All current users should not have an issue if you already have the PWA option or the other option. I do plan on removing the 2 app-running options for a full desktop app, meaning PWA won't work for new users when I finally get a working full desktop app in the future)
+(Sorry for the all caps, but I need everyone to know this. All current users should not have an issue if you already have the PWA option or the other option. I do plan on keeping the PWA option even when the full desktop app eventually comes out)
 
 
 This is for those who don't like most boring sound machines or would like to be able to fully customize their experience. All you need to do is download the app. Recommended specs: use a Raspberry Pi 4 or newer for low power usage, 2 GB of RAM minimum (4 GB recommended), and at least 64 GB of storage (128 GB recommended).
@@ -26,6 +26,9 @@ Features:
 - Offline Pro user optimized
 - Tons of customizability
 - Sound Circle (be able to upload your own sounds for users to use, coming in a future update)
+- Reminders
+- Notes
+- Nightlight with a few modes
 
 Note when downloading. There is a PWA option, [which is linked](https://night-machine--malpal1350.replit.app/), so you can download directly from the browser. If you just use it on the website and don't download it, you will have reliability issues due to strict browser limits, especially for audio, so use it in the browser for testing only. If, for some reason, you can't download from the browser (only browsers like Chrome and Chromium support PWA downloading), you can download the ZIP file.
 
@@ -35,7 +38,7 @@ Create groups: choose a name, color, icon, and whether it is a main group, effec
 
 Also, you can choose to limit, for example, after 5 plays or after a certain amount of time (fixed or random).
 
-Notice that you have to find or make your own audio files (.mp3 or .wav). You can choose what you want; if you download from the web, listen to the audio first so you don't get unexpected sounds.
+Notice that you have to find or make your own audio files (.mp3 or .wav). You can choose what you want; if you download from an unknown source, listen to the audio first so you don't get unexpected sounds.
 
 If you find a sound file you like, for example, a cricket sound, but it has a small cut at the end, use free software called Audacity to cut that pause so the audio file, when looped, doesn't have that pause.
 
@@ -45,7 +48,7 @@ You can have your session start manually, with a timer, or at a specific time. T
 
 [Website Link for PWA Downloading: https://night-machine--malpal1350.replit.app/](https://night-machine--malpal1350.replit.app/)
 
-My setup: I have a Raspberry Pi 5 with 4GB of RAM and 128GB of storage running ubuntu os. I use a 7-inch screen made for Raspberry Pi 5 touch screen (I don't recommend getting a screen smaller than 7 in), and if I need to, I have a wireless mouse & keyboard combo I can quickly pull out of my nightstand if I need it.
+My setup: I have a Raspberry Pi 5 with 4GB of RAM and 128GB of storage running ubuntu os. I use a 7-inch screen made for Raspberry Pi 5 touchscreen (I don't recommend getting a screen smaller than 7 in), and if I need to, I have a wireless mouse & keyboard combo I can quickly pull out of my nightstand if I need it.
 
 FAQ:
 
